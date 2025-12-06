@@ -16,7 +16,7 @@ spec:
       project: default
       source:
         repoURL: https://github.com/chand01-g/myargocd_platform.git
-        targetRevision: HEAD
+        targetRevision: main
         path: charts/webapp
         helm:
           valueFiles:
